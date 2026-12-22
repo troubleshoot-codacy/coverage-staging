@@ -53,4 +53,11 @@ public class Math {
             return x + y;
         }
     }
+
+    /**
+     * Multiplies 2 numbers
+     */
+    public int multiply(int x, int y) {
+        return x * y;
+    }
 }

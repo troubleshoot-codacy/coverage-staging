@@ -18,4 +18,11 @@ public class MathTest {
 //        Math math = new Math(4);
 //        assertEquals(1, math.magicAdd(3, 4));
 //    }
+
+    @Test
+    public void shouldMultiplyNumbers() {
+        Math math = new Math(23);
+
+        assertEquals(12, math.multiply(3, 4));
+    }
 }
